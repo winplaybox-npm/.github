@@ -27,7 +27,7 @@
 
 ---
 
-### 🛡️ Security & CI
+### Security & CI
 
 | Package | Version | What it does |
 | --- | --- | --- |
@@ -37,7 +37,7 @@
 | [`@winplaybox/webhook-signature-kit`](https://www.npmjs.com/package/@winplaybox/webhook-signature-kit) | [![npm](https://img.shields.io/npm/v/@winplaybox/webhook-signature-kit?style=flat-square&color=cb3837&label=)](https://www.npmjs.com/package/@winplaybox/webhook-signature-kit) | Provider-neutral HMAC webhook verification with replay protection. |
 | [`db-schema-drift-check`](https://www.npmjs.com/package/db-schema-drift-check) | [![npm](https://img.shields.io/npm/v/db-schema-drift-check?style=flat-square&color=cb3837&label=)](https://www.npmjs.com/package/db-schema-drift-check) | Read-only database schema drift detection with classified diffs. |
 
-### ⚙️ Runtime utilities
+### Runtime utilities
 
 | Package | Version | What it does |
 | --- | --- | --- |
@@ -49,14 +49,14 @@
 | [`deterministic-test-fixtures`](https://www.npmjs.com/package/deterministic-test-fixtures) | [![npm](https://img.shields.io/npm/v/deterministic-test-fixtures?style=flat-square&color=cb3837&label=)](https://www.npmjs.com/package/deterministic-test-fixtures) | Seeded, reproducible test data independent of clock, timezone and locale. |
 | [`ffprobe-contract`](https://www.npmjs.com/package/ffprobe-contract) | [![npm](https://img.shields.io/npm/v/ffprobe-contract?style=flat-square&color=cb3837&label=)](https://www.npmjs.com/package/ffprobe-contract) | Validate FFprobe JSON against declarative media delivery contracts. |
 
-### 🧩 UI frameworks
+### UI frameworks
 
 | Package | Version | What it does |
 | --- | --- | --- |
 | [`react-async-state-kit`](https://www.npmjs.com/package/react-async-state-kit) | [![npm](https://img.shields.io/npm/v/react-async-state-kit?style=flat-square&color=cb3837&label=)](https://www.npmjs.com/package/react-async-state-kit) | Race-safe async state for React with AbortSignal and stale-request protection. |
 | [`vue-a11y-state-kit`](https://www.npmjs.com/package/vue-a11y-state-kit) | [![npm](https://img.shields.io/npm/v/vue-a11y-state-kit?style=flat-square&color=cb3837&label=)](https://www.npmjs.com/package/vue-a11y-state-kit) | Headless, SSR-safe Vue 3 composables for accessible disclosure and selection. |
 
-### 📄 Office.js add-ins
+### Office.js add-ins
 
 | Package | Version | What it does |
 | --- | --- | --- |
@@ -64,7 +64,7 @@
 | [`office-word-template-contract`](https://www.npmjs.com/package/office-word-template-contract) | [![npm](https://img.shields.io/npm/v/office-word-template-contract?style=flat-square&color=cb3837&label=)](https://www.npmjs.com/package/office-word-template-contract) | Declarative contracts for Word content controls. |
 | [`office-excel-workbook-contract`](https://www.npmjs.com/package/office-excel-workbook-contract) | [![npm](https://img.shields.io/npm/v/office-excel-workbook-contract?style=flat-square&color=cb3837&label=)](https://www.npmjs.com/package/office-excel-workbook-contract) | Read-only structure contracts for Excel workbooks. |
 
-### 📱 React Native
+### React Native
 
 | Package | Version | What it does |
 | --- | --- | --- |
@@ -76,7 +76,7 @@
 | [`rn-imei`](https://www.npmjs.com/package/rn-imei) | [![npm](https://img.shields.io/npm/v/rn-imei?style=flat-square&color=cb3837&label=)](https://www.npmjs.com/package/rn-imei) | Read the device IMEI on Android. |
 | [`shadowking`](https://www.npmjs.com/package/shadowking) | [![npm](https://img.shields.io/npm/v/shadowking?style=flat-square&color=cb3837&label=)](https://www.npmjs.com/package/shadowking) | One-line box shadows for images and elements. |
 
-### 🌐 Beyond JavaScript
+### Beyond JavaScript
 
 | Package | Registry | Install |
 | --- | --- | --- |
