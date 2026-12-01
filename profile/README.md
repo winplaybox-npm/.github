@@ -81,6 +81,7 @@
 | Package | Registry | Install |
 | --- | --- | --- |
 | [python-env-contract](https://github.com/winplaybox-npm/python-env-contract) | [![PyPI](https://img.shields.io/pypi/v/python-env-contract?style=flat-square&label=PyPI)](https://pypi.org/project/python-env-contract/) | `pip install python-env-contract` |
+| [pypi-provenance-policy](https://github.com/winplaybox-npm/pypi-provenance-policy) | [![PyPI](https://img.shields.io/pypi/v/pypi-provenance-policy?style=flat-square&label=PyPI)](https://pypi.org/project/pypi-provenance-policy/) | `pip install pypi-provenance-policy` |
 | [cargo-publish-surface-audit](https://github.com/winplaybox-npm/cargo-publish-surface-audit) | [![crates.io](https://img.shields.io/crates/v/cargo-publish-surface-audit?style=flat-square&label=crates.io)](https://crates.io/crates/cargo-publish-surface-audit) | `cargo install cargo-publish-surface-audit` |
 | [composer-plugin-guard](https://github.com/winplaybox-npm/composer-plugin-guard) | [![Packagist](https://img.shields.io/packagist/v/winplaybox/composer-plugin-guard?style=flat-square&label=Packagist)](https://packagist.org/packages/winplaybox/composer-plugin-guard) | `composer require --dev winplaybox/composer-plugin-guard` |
 | [go-embed-audit](https://github.com/winplaybox-npm/go-embed-audit) | [![Go](https://img.shields.io/github/v/tag/winplaybox-npm/go-embed-audit?style=flat-square&label=Go)](https://pkg.go.dev/github.com/winplaybox-npm/go-embed-audit) | `go install github.com/winplaybox-npm/go-embed-audit/cmd/go-embed-audit@latest` |
