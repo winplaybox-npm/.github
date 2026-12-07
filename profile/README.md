@@ -87,6 +87,7 @@
 | [go-embed-audit](https://github.com/winplaybox-npm/go-embed-audit) | [![Go](https://img.shields.io/github/v/tag/winplaybox-npm/go-embed-audit?style=flat-square&label=Go)](https://pkg.go.dev/github.com/winplaybox-npm/go-embed-audit) | `go install github.com/winplaybox-npm/go-embed-audit/cmd/go-embed-audit@latest` |
 | [go-build-matrix-audit](https://github.com/winplaybox-npm/go-build-matrix-audit) | [![Go](https://img.shields.io/github/v/tag/winplaybox-npm/go-build-matrix-audit?style=flat-square&label=Go)](https://pkg.go.dev/github.com/winplaybox-npm/go-build-matrix-audit) | `go install github.com/winplaybox-npm/go-build-matrix-audit/cmd/go-build-matrix-audit@latest` |
 | [jvm-json-compat-testkit](https://github.com/winplaybox-npm/jvm-json-compat-testkit) | [![Maven Central](https://img.shields.io/maven-central/v/io.github.winplaybox/jvm-json-compat-testkit?style=flat-square&label=Maven)](https://central.sonatype.com/artifact/io.github.winplaybox/jvm-json-compat-testkit) | `testImplementation("io.github.winplaybox:jvm-json-compat-testkit:0.1.0")` |
+| [service-loader-contract-maven-plugin](https://github.com/winplaybox-npm/service-loader-contract-maven-plugin) | [![Maven Central](https://img.shields.io/maven-central/v/io.github.winplaybox/service-loader-contract-maven-plugin?style=flat-square&label=Maven)](https://central.sonatype.com/artifact/io.github.winplaybox/service-loader-contract-maven-plugin) | Maven `<plugin>` `io.github.winplaybox:service-loader-contract-maven-plugin:0.1.0` |
 
 ---
 
